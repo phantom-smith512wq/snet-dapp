@@ -1,11 +1,19 @@
 export const useStyles = theme => ({
-  ExpiredSessionContainer: {
+  mainContainer: {
     textAlign: "center",
     "& button": {
       marginTop: 36,
       marginRight: "0 !important",
       paddingBottomg: 15,
     },
+  },
+  description: {
+    paddingLeft: 20,
+    margin: 0,
+    color: theme.palette.text.alertBoxColor,
+    fontSize: 14,
+    letterSpacing: 0.25,
+    lineHeight: "20px",
   },
   PurchaseFlowContainer: { padding: "0 50px 50px" },
   PurchaseFlowDescription: {
@@ -36,6 +44,18 @@ export const useStyles = theme => ({
     fontWeight: 600,
   },
   tooltip: { fontSize: 14 },
+  paymentChannelAndDetails: {
+    marginTop: 35,
+    display: "flex",
+    justifyContent: "space-between",
+  },
+  paymentChannelDropDownContainer: { display: "flex" },
+  infoIconContainer: {
+    marginRight: 10,
+    alignSelf: "center",
+    color: theme.palette.text.lightShadedGray,
+    fontSize: 20,
+  },
   paymentChannelDropDown: {
     width: 278,
     padding: "0 10px",
@@ -51,7 +71,7 @@ export const useStyles = theme => ({
   dropDownTitle: {
     padding: "0 5px",
     position: "absolute",
-    top: -9,
+    top: -11,
     left: 10,
     backgroundColor: theme.palette.text.white,
     color: theme.palette.text.dialogTitle,
@@ -59,10 +79,9 @@ export const useStyles = theme => ({
     letterSpacing: 0.4,
   },
   walletIcon: { color: theme.palette.text.lightShadedGray },
-  infoIconContainer: {
-    marginRight: 10,
-    alignSelf: "center",
-    color: theme.palette.text.lightShadedGray,
-    fontSize: 20,
+  btnsContainer: {
+    marginTop: 64,
+    textAlign: "center",
+    "& button": { marginRight: "32px" },
   },
 });
